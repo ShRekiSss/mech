@@ -3,6 +3,8 @@
 Joke FM synth firmware for the **M-VAVE FM-1**, dressed as the AnalMech / AnalTool
 plugins: riveted copper plate, toxic humour, ASCII-only screen.
 
+Repo: <https://github.com/ShRekiSss/mech> · Release: <https://github.com/ShRekiSss/mech/releases/tag/v0.2>
+
 ![screen](analmech/docs/screen.png)
 
 ## Release
