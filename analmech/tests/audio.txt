@@ -1,0 +1,64 @@
+# ANALMECH: one note per preset, a WAV each (host render)
+wait 200
+wav p0-gutdrone.wav
+key 0 down 100 64
+wait 900
+key 0 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p1-skinflute.wav
+key 4 down 110 64
+wait 900
+key 4 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p2-bloodpulse.wav
+key 0 down 120 64
+wait 900
+key 0 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p3-mucus.wav
+key 2 down 90 64
+wait 900
+key 2 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p4-fartpipe.wav
+key 5 down 100 64
+wait 900
+key 5 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p5-skin.wav
+key 7 down 100 64
+wait 900
+key 7 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p6-copper.wav
+key 9 down 100 64
+wait 900
+key 9 up
+wavstop
+wait 100
+turn SELECT 1
+wait 100
+wav p7-goo.wav
+key 12 down 100 64
+wait 900
+key 12 up
+wavstop
+wait 100

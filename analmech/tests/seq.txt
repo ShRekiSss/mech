@@ -1,0 +1,18 @@
+wait 2000
+tap REC
+wait 50
+key 0 down 100 64
+wait 30
+key 0 up
+wait 30
+key 4 down 100 64
+wait 30
+key 4 up
+wait 30
+tap REC
+wait 50
+tap PLAY
+wait 900
+tap PLAY
+wait 100
+expect note -1

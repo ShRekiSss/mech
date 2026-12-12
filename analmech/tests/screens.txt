@@ -1,0 +1,21 @@
+# ANALMECH: screenshots for the manual and the site
+wait 700
+shot screen-splash.png
+wait 1100
+shot screen-synth.png
+key 7 down 90 50
+wait 150
+shot screen-key.png
+key 7 up
+tap FX
+wait 1500
+shot screen-fx.png
+tap FX
+wait 400
+turn SELECT 2
+wait 1500
+shot screen-patch.png
+key 7 down 90 50
+wait 150
+shot screen-fx-key.png
+key 7 up

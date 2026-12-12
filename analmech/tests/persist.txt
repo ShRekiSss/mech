@@ -1,0 +1,31 @@
+# ANALMECH: settings survive a restart (plat_store)
+wait 2000
+turn SELECT 2
+turn PRESET 3
+tap OCT+
+tap FX
+wait 200
+expect patch 2
+expect octave 1
+expect page 5
+expect dirty 1
+tap SAVE
+wait 200
+expect dirty 0
+reboot
+wait 2000
+expect patch 2
+expect octave 1
+expect page 5
+expect dirty 0
+shot persist.png
+tap FX
+wait 1500
+key 3 down 90 40
+wait 100
+expect note 68
+expect vel 90
+shot persist-key.png
+key 3 up
+wait 50
+expect note -1

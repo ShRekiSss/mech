@@ -1,0 +1,16 @@
+# ANALMECH: keys and MIDI in/out
+wait 2000
+key 0 down 100 64
+wait 60
+expect_out USB 90 35 64
+expect note 53
+expect vel 100
+midi 90 3C 64
+wait 60
+expect note 60
+midi 80 3C 00
+wait 60
+expect note -1
+key 0 up
+wait 60
+expect_out USB 80 35 00

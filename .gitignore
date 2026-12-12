@@ -1,0 +1,9 @@
+build/
+.toolchain/
+*.o
+*.elf
+*.dis
+__pycache__/
+*.pyc
+.venv/
+node_modules/
